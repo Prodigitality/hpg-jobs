@@ -34,7 +34,7 @@ MR Google Sheet ──(every 30 min)──▶ hpg-jobs pipeline (GitHub Action, 
             HPG /careers · HELPRO · DSSI · DSIC · GR8STAFF  ← each Careers page reads jobs.json
 ```
 
-- **This repo (`cowniv/hpg-jobs`) is PUBLIC** — the free GitHub plan cannot serve a private
+- **This repo (`Prodigitality/hpg-jobs`) is PUBLIC** — the free GitHub plan cannot serve a private
   repo's file publicly. It holds code, the written job copy and the cleaned feed only. The sheet
   URL (and later the service-account key) live in **Actions secrets**, never in the repo.
 - The sites never touch the sheet. They fetch the feed with a 30-minute revalidate and keep their
@@ -71,7 +71,7 @@ MR Google Sheet ──(every 30 min)──▶ hpg-jobs pipeline (GitHub Action, 
       sign-in page instead of an xlsx (sheet unshared) fails the run and leaves the feed alone.
       Fixed on the way: a restored "ñ" stopped ALL-CAPS areas being title-cased.*
 - [ ] **6. GitHub Action** — cron every 30 min + manual run; commits the feed only when it
-      changed; secret `MR_SHEET_ID`. Push the repo to `cowniv/hpg-jobs` (public).
+      changed; secret `MR_SHEET_ID`. Push the repo to `Prodigitality/hpg-jobs` (public).
 
 ### Sites
 - [ ] **7. HPG `/careers` job board** — search, filters, list + detail, Apply mailto, empty state;
